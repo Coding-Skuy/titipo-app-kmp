@@ -1,5 +1,7 @@
 # TitipO App KMP — Divisi TitipO (Community Commerce)
 
+> **Core bisnis TitipO:** TitipO menghubungkan ibu rumah tangga dan siapa pun yang memasak di rumah dengan pedagang keliling yang mereka sukai dan percaya, untuk menitipkan belanjaan. [Selengkapnya](https://github.com/Coding-Skuy/TitipO-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 > 1 codebase, 2 peran: **vendor** (penitip keliling) + **rumah tangga** (penitip harian).
 > Bagian dari TownHall: [TitipO-TownHall](https://github.com/Coding-Skuy/TitipO-TownHall).
 > Kontrak auth mengikuti pola Lumbung: JWT dengan `aud=titipo`, verifikasi via JWKS Lumbung — lihat [Lumbung-TownHall](https://github.com/Coding-Skuy/Lumbung-TownHall) dan `titipo-backend-service/docs/auth.md`.

@@ -4,6 +4,18 @@ Aplikasi mobile Android dan iOS TitipO (satu biner, dua peran: rumah tangga dan 
 
 Divisi TitipO (Epic E2 [#3](https://github.com/Coding-Skuy/ChefGenie-TownHall/issues/3), milestone v1.0.0). Bahasa semua artefak: Indonesia.
 
+## Core bisnis divisi
+
+TitipO menghubungkan ibu rumah tangga dan siapa pun yang memasak di rumah dengan pedagang keliling yang mereka sukai dan percaya, untuk menitipkan belanjaan.
+
+Batas MVP: Barang titipan terbatas pada katalog Lumbung. Pesan maksimal pukul 20.00, serah besok pukul 06.00 sampai 08.00, vendor dalam radius 5 km. Satu pesanan untuk satu vendor, maksimal 20 kg.
+
+Menitip barang dagangan milik vendor di luar katalog Lumbung termasuk core bisnis, tetapi belum masuk MVP dan belum dijadwalkan.
+
+- Rujukan: [BRD 00 v1.0.1](https://github.com/Coding-Skuy/TitipO-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md) (draft).
+- Angka, kontrak, dan aturan MVP tetap mengikuti dokumen v1.0.0 di bawah.
+- Jangan membangun hal di luar batas MVP tanpa tiket yang disetujui.
+
 ## Sumber kebenaran
 
 Dokumen beku v1.0.0 ada di repo [TitipO-TownHall](https://github.com/Coding-Skuy/TitipO-TownHall). Repo ini hanya menjalankan, bukan mendefinisikan, requirement.
